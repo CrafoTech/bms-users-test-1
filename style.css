@@ -1,0 +1,1664 @@
+* {
+  box-sizing: border-box;
+  transition: .2s all;
+}
+html,body {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+    background: linear-gradient(-40deg, #01111d 0%, rgba(0, 90, 123, 0.863) 100%);
+}
+
+/* ------------ Initial Screen ---------------*/
+
+header {
+    width: 100%;
+    height: 100vh;
+    background: gray;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    opacity: 1;
+    transition: all .2s;
+}
+
+.onlinestatus {
+    width: 100%;
+    height: 100%;
+    background: black;
+    color: whitesmoke;
+}
+.onlinestatus h1 {
+    /* width: 100px; */
+    height: 100px;
+    /* border-radius: 50%; */
+    background: navy;
+    color: #008d76;
+    text-align: center;
+}
+
+header .initial-screen {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background: linear-gradient(-40deg, #01111d 0%, rgba(0, 90, 123, 0.863) 100%);
+    overflow: hidden;
+    display: block;
+}
+header .initial-screen section {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+header .initial-screen section .card-1 {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: init_app_animation;
+    animation-timing-function: linear;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+}
+@keyframes init_app_animation {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(-30px);
+        opacity: 1;
+
+    }
+}
+header .initial-screen section .card-1 .app-logo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: rgb(5, 23, 46);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header .initial-screen section .card-1 .app-logo span {
+    color: #d6e628;
+    font-weight: bolder;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+header .initial-screen section .card-1 .txt {
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid black; */
+    text-align: center;
+}
+header .initial-screen section .card-1 .txt p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+header .initial-screen section .card-1 .txt p span:first-child {
+    font-weight: bolder;
+    font-size: 24px;
+    color: #99A70B;
+}
+header .initial-screen section .card-1 .txt p span:last-child {
+    font-size: 18px;
+    color: rgb(113, 250, 152);
+}
+header .initial-screen section .card-2 {
+    /* border: 2px solid green; */
+    position: relative;
+    top: 210px;
+}
+header .initial-screen section .card-2 p {
+    font-weight: bold;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+main {
+    display: none;
+    opacity: 0;
+    transition: all .2s;
+}
+
+/* ------------ Login Screen ---------------*/
+
+main .login-screen {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background: linear-gradient(-40deg, #01111d 0%, rgba(0, 90, 123, 0.863) 100%);
+    display: flex;
+}
+main .login-screen section {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .login-screen section .form{
+    width: 98%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main .login-screen section .form .head h1 {
+    color: whitesmoke;
+    font-size: 30px;
+}
+main .login-screen section .form .fields {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main .login-screen section .form .fields label {
+    width: 93%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+main .login-screen section .form .fields label span {
+    margin-left: 2px;
+    padding: 5px;
+    font-size: 17px;
+    font-weight: bold;
+    color: bisque;
+    font-size: 20px;
+    /* border: 1px solid; */
+}
+main .login-screen section .form .fields label span img{
+    width: 14px;
+    margin-left: 4px;
+    margin-right: 6px;
+}
+main .login-screen section .form .fields label input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: .2em;
+    color: #013028;
+    font-size: 16px;
+}
+main .login-screen section .form .fields label input:hover {
+    outline: none;
+    border: none;
+}
+main .login-screen section .form .fields button {
+    width: 93%;
+    padding: 15px;
+    border-radius: .2em;
+    background: #026e4a;
+    color: bisque;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+main .login-screen section .form .fields button:hover {
+    background: #039061;
+}
+main .login-screen section .form #view_passowrd {
+    width: 30px;
+    cursor: pointer;
+    position: relative;
+    left: 150px;
+    bottom: 35px;
+}
+
+
+/* ------------ Main Screen ---------------*/
+main .main-screen {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background: linear-gradient(-40deg, rgba(0, 90, 123, 0.863) 0%, #01111d 100%);
+    display: none;
+}
+main .main-screen section {
+    width: 100%;
+    height: 100%;
+}
+
+main .main-screen section .menue-section  {
+background: linear-gradient(40deg,#01111d  0%, rgb(0, 90, 123) 100%);
+    width: 0%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    border-top-right-radius: 1.2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    transition: .2s all;
+}
+main .main-screen section .menue-section  .sec-1 {
+    width: 100%;
+    padding-top: 5px;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .main-screen section .menue-section  .sec-1 .profile-pic {
+    width: 35px;
+    height: 35px;
+    background: bisque;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .main-screen section .menue-section  .sec-1 .profile-pic img {
+    width: 90%;
+}
+main .main-screen section .menue-section  .sec-1 .profile-name {
+    /* border: 2px solid black; */
+    width: 100px;
+}
+main .main-screen section .menue-section  .sec-1 .profile-name p {
+    margin-left: 3px;
+    color: #F2FD7D;
+}
+main .main-screen section .menue-section  .sec-1 .menue-close {
+    width: 35px;
+    height: 35px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 5px;
+    border-radius: 50%;
+    
+    
+}
+main .main-screen section .menue-section  .sec-1 .menue-close:hover {
+    background: #09423e;
+}
+main .main-screen section .menue-section  .sec-1 .menue-close .slash {
+    height: 90%;
+    border: 1px solid bisque;
+    border-radius: .3em;
+    
+}
+main .main-screen section .menue-section  .sec-1 .menue-close .slash_1 {
+    width: 0px;
+    margin-right: -5px;
+    transform: rotate(50deg);
+    margin-left: 6px;
+}
+main .main-screen section .menue-section  .sec-1 .menue-close .slash_2 {
+    width: 0px;
+    transform: rotate(-40deg);
+    margin-right: 3px;
+}
+
+main .main-screen section .menue-section  .sec-2  {
+    /* border: 2px solid black; */
+    width: 98%;
+    margin: 0 auto;
+}
+main .main-screen section .menue-section  .sec-2  .section-btns {
+    width: 98%;
+    height: 50px;
+    margin: 1px;
+    color: beige;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: .3em;
+}
+main .main-screen section .menue-section  .sec-2  .section-btns p {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transition: .2s all;
+    margin: 0 auto;
+    border-radius: .3em;
+    color: whitesmoke;
+}
+main .main-screen section .menue-section  .sec-2  .section-btns p:hover {
+    background: rgb(0, 35, 40);
+    cursor: pointer;
+}
+main .main-screen section .menue-section  .sec-2  .section-btns p span {
+    font-weight: bolder;
+    font-size: 18px;
+    margin-left: 8px;
+}
+main .main-screen section .menue-section  .sec-2  .section-btns p img {
+    width: 25px;
+    height: 25px;
+    margin-left: 8px;
+    border-radius: .6em;
+}
+main .main-screen section .menue-section  .menue-footer {
+    /* border: 2px solid greenyellow; */
+   height: 100px;
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 {
+    /* border: 2px solid rgb(17, 63, 199); */
+    width: 90%;
+    height: 40px;
+    /* display: flex; */
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 .txt {
+    width: 60%;
+    /* border: 2px solid aqua; */
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 .txt p {
+    color: whitesmoke;
+    font-weight: bold;
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 .mode {
+    width: 45px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s all;
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 .mode .mode-box-1 {
+    width: 25px;
+    height: 15px;
+    background: whitesmoke;
+    border-radius: .15em;
+    transition: .2s all;
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 .mode .mode-box-2 {
+    width: 16px;
+    height: 25px;
+    background: rgb(7, 1, 24);
+    border-radius: .15em;
+    position: relative;
+    right: 5px;
+    transition: .2s all;
+}
+main .main-screen section .menue-section  .menue-footer .sec-1 .mode .dark_light {
+    width: 16px;
+    height: 25px;
+    background: rgb(181, 169, 2);
+    border-radius: .15em;
+    position: relative;
+    right: 30px;
+    transition: .2s all;
+    
+}
+main .main-screen section .menue-section  .menue-footer .sec-2 {
+    width: 100%;
+    /* background: gray; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+main .main-screen section .menue-section  .menue-footer .sec-2 .company-logo {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: bisque;
+    background-image: url(assets/icons/CrafoTech.png);
+    background-size: 100%;
+}
+main .main-screen section .menue-section  .menue-footer .sec-2 .company-name {
+    /* border: 1px solid lime; */
+    width: 70%;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */justify-content: space-evenly;
+    
+}
+main .main-screen section .menue-section  .menue-footer .sec-2 .company-name span {
+    font-size: 11px;
+    color: #F2FD7D;
+}
+
+/* ----------------- Header Section ----------------------*/
+main .main-screen section .section-header {
+    width: 98%;
+    margin: 0 auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+main .main-screen section .section-header .menue {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor: pointer;
+}
+main .main-screen section .section-header .menue:hover {
+    background: #154739;
+}
+main .main-screen section .section-header .menue .slash {
+    border: 3px solid #f2fd7dd7;
+    height: 0px;
+    width: 95%;
+    border-radius: .3em;
+    /* margin: 1px; */
+}
+main .main-screen section .section-header .section-indicator {
+    /* border: 2px solid navy; */
+    height: 30px;
+    margin-left: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .main-screen section .section-header .section-indicator p {
+    color: #c6d05f;
+    font-weight: bolder;
+    font-size: 22px;
+}
+main .main-screen section .section-header .section-indicator button {
+    width: 100px;
+    padding: 8px;
+    background: rgb(68, 15, 124);
+    color: bisque;
+    border-radius: .3em;
+    border: none;
+    position: relative;
+    left: 130px;
+    top: 5px;
+    display: none;
+}
+
+/* ------------------------------ SECTIONS NOW ------------------------------ */
+/* ---------------- Dashboard Section */
+main .dashboard-section {
+    width: 0%;
+    height: 100%;
+    display: none;
+    transition: .2s all;
+    overflow: hidden;
+}
+main .dashboard-section section {
+    width: 98%;
+    height: 100%;
+    margin: 0 auto;
+}
+main .dashboard-section section .first-cards {
+    /* background: gray; */
+    padding: 10px;
+}
+main .dashboard-section section .first-cards .cards {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .dashboard-section section .first-cards .cards .card {
+    width: 30%;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: .5em;
+    transition: .3s all;
+    box-shadow: 0 5px 10px 0 rgba(28, 28, 28, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    background: linear-gradient(40deg,#c36602  0%, rgb(0, 90, 123) 100%);
+}
+main .dashboard-section section .first-cards .cards .card #num_p {
+    font-weight: bolder;
+    font-size: 28px;
+    color: #7cdd05;
+}
+main .dashboard-section section .first-cards .cards .card #label_p{
+    text-align: center;
+    width: 95%;
+    color: #143e7e;
+    /* background: #701556; */
+}
+main .dashboard-section section .second-cards {
+    height: 60%;
+}
+main .dashboard-section section .second-cards .header {
+    color: whitesmoke;
+    width: 90%;
+    margin: 0 auto;
+}
+main .dashboard-section section .second-cards .header p {
+    font-weight: bolder;
+    font-size: 20px;
+    padding: 5px;
+    color: #7cdd05;
+}
+main .dashboard-section section .second-cards .record-cards {
+    overflow: scroll;
+    height: 100%;
+    scrollbar-width: none;
+}
+main .dashboard-section section .second-cards .record-cards .card {
+    width: 98%;
+    /* border-bottom: 2px solid #7cdd05; */
+    box-shadow: 0 5px 10px 0 rgba(28, 28, 28, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    margin: 0 auto;
+    border-radius: .4em;
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    transition: .2s all;
+}
+main .dashboard-section section .second-cards .record-cards .card .section {
+    /* border: 1px solid lime; */
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .dashboard-section section .second-cards .record-cards .card .section span:first-child {
+    color: gold;
+    font-weight: bold;
+}
+main .dashboard-section section .second-cards .record-cards .card .section span:last-child {
+    color: whitesmoke;
+    font-size: 12px;
+}
+
+/* ---------------- Analytics Section */
+main .analytics-section {
+    width: 0%;
+    height: 100%;
+    transition: .2s all;
+    overflow: hidden;
+    display: none;
+}
+main .analytics-section section {
+    width: 100%;
+    height: 100%;
+}
+main .analytics-section section .header {
+    width: 99%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+main .analytics-section section .header .first {
+    width: 55%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    transition: .2s;
+}
+main .analytics-section section .header .first .select-sort-1{
+    /* border: 2px solid black; */
+}
+main .analytics-section section .header .first .select-sort-1 input{
+    border: none;
+    text-align: center;
+    border-radius: .3em;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 6px;
+    background: #036857;
+    color: #7cdd05;
+}
+main .analytics-section section .header .first .select-sort-1 span {
+    color: bisque;
+}
+main .analytics-section section .header .first .select-sort-1 span #recordsFor {
+    color: #c6d05f;
+}
+main .analytics-section section .header .first .select-sort-2{
+    /* border: 2px solid blue; */
+    visibility: hidden;
+}
+main .analytics-section section .header .first .select-sort-2 button {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    border-radius: .3em;
+    margin-left: 5px;
+    border: none;
+    background: #036857;
+    
+}
+main .analytics-section section .header .first .select-sort-2 .filter_card{
+    display: none;
+}
+main .analytics-section section .header .second {
+    /* border: 1px solid black; */
+}
+main .analytics-section section .header .second button {
+    padding: 8px;
+    border-radius: .3em;
+    border: none;
+    cursor: pointer;
+    background: #008d76;
+    color: #28014b;
+}
+main .analytics-section section .analytics-record-cards {
+    width: 100%;
+    height: 76.3%;
+    margin-top: 10px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+main .analytics-section section .analytics-record-cards .card {
+    width: 97%;
+    background: rgba(128, 0, 85, 0.037);
+    box-shadow: 0 5px 10px 0 rgba(28, 28, 28, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    border: 2px solid rgb(3, 122, 112);
+    margin: 0 auto;
+    border-radius: 1em;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .analytics-section section .analytics-record-cards .card .row{
+    padding: 5px;
+    margin: 5px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .analytics-section section .analytics-record-cards .card .row .box {
+    width: 30%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+main .analytics-section section .analytics-record-cards .card .row .box span:first-child {
+    color: rgb(170, 195, 2);
+    font-size: 13px;
+}
+main .analytics-section section .analytics-record-cards .card .row .box span:last-child {
+    color: rgb(196, 255, 212);
+    font-size: 12px;
+}
+main .analytics-section section .analytics-record-cards .card .row .box button {
+    padding: 8px;
+    border-radius: .2em;
+    border: none;
+    cursor: pointer;
+    background: rgb(1, 88, 146);
+    color: bisque;
+    
+}
+main .analytics-section section .analytics-record-cards .card .first-row {
+    /* background: red; */
+}
+
+
+/* ---------------- User Account Section */
+main .account-section {
+    width: 0%;
+    height: 100%;
+    scrollbar-width: none;
+    transition: .2s all;
+    overflow: hidden;
+    overflow-y: scroll;
+    display: none;
+}
+main .account-section section {
+    width: 100%;
+    height: 100%;
+}
+main .account-section section .subscription-analytics {
+    width: 100%;
+    margin:  0 auto;
+    height: 25%;
+    
+}
+main .account-section section .subscription-analytics .first {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    color: aliceblue;
+    padding: 10px;
+}
+main .account-section section .subscription-analytics .first span:first-child {
+    font-size: 28px;
+    font-weight: bolder;
+}
+main .account-section section .subscription-analytics .second {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+}
+main .account-section section .subscription-analytics .second .card {
+    width: 33.3%;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    color: bisque;
+    border-radius: .4em;
+    box-shadow: 0 5px 10px 0 rgba(28, 28, 28, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    margin: 4px;
+}
+main .account-section section .subscription-analytics .second .card span:first-child {
+    font-size: 30px;
+}
+main .account-section section .subscription-analytics .second .card span:last-child {
+    font-size: 14px;
+    /* padding: 3px; */
+}
+main .account-section section .user-profile {
+    width: 100%;
+    padding: 10px;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+}
+main .account-section section .user-profile .header {
+    width: 100%;
+    /* border: 2px solid whitesmoke; */
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+main .account-section section .user-profile .header p {
+    color: whitesmoke;
+    font-size: 28px;
+    font-weight: bolder;
+    text-indent: 12px;
+}
+main .account-section section .user-profile .user-profile-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main .account-section section .user-profile .user-profile-form label {
+    width: 95%;
+    /* margin: 5px; */
+    display: flex;
+    flex-direction: column;
+}
+main .account-section section .user-profile .user-profile-form label span:first-child{
+    color: whitesmoke;
+    text-indent: 5px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 5px;
+    margin: 8px;
+}
+main .account-section section .user-profile .user-profile-form label span:first-child img {
+    width: 25px;
+    height: 25px;
+    border-radius: .3em;
+}
+main .account-section section .user-profile .user-profile-form label span:last-child {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+main .account-section section .user-profile .user-profile-form label span:last-child input {
+    padding: 10px;
+    border: none;
+    border-radius: .3em;
+    width: 80%;
+    background: rgba(0, 191, 255, 0.102);
+    color: bisque;
+
+}
+main .account-section section .user-profile .user-profile-form label span:last-child img {
+    width: 30px;
+    height: 30px;
+    border-radius: .3em;
+    margin-left: 5px;
+    display: none;
+    
+}
+main .account-section section .user-profile .user-profile-form button{
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: .4em;
+    cursor: pointer;
+    margin-right: 40px;
+    margin-top: 15px;
+    transition: .3s all;
+    background: rgb(0, 127, 8);
+    color: bisque;
+}
+main .account-section section .user-profile .user-profile-form button:hover {
+    background: rgb(3, 71, 8);
+    color: bisque;
+}
+
+
+/* ---------------- Management Analytics Section */
+main .manage-analytics-section {
+    width: 0%;
+    height: 100%;
+    transition: .2s all;
+    overflow: hidden;
+    display: none;
+}
+main .manage-analytics-section section {
+    width: 100%;
+    height: 100%;
+}
+main .manage-analytics-section section .header {
+    width: 99%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+main .manage-analytics-section section .header .first {
+    /* border: 1px solid black; */
+    width: 55%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    transition: .2s;
+}
+main .manage-analytics-section section .header .first .select-sort-1{
+    /* border: 2px solid black; */
+}
+main .manage-analytics-section section .header .first .select-sort-1 input{
+    border: none;
+    text-align: center;
+    border-radius: .3em;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 6px;
+    background: #036857;
+    color: #7cdd05;
+    width: 120px;
+}
+main .manage-analytics-section section .header .first .select-sort-2{
+    /* border: 2px solid blue; */
+}
+main .manage-analytics-section section .header .first .select-sort-2 button {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    border-radius: .3em;
+    margin-left: 5px;
+    border: none;
+    background: #036857;
+    color: #7cdd05;
+    /* display: none; */
+}
+main .manage-analytics-section section .header .first .select-sort-2 .filter_card{
+    display: none;
+}
+main .manage-analytics-section section .header .second {
+    /* border: 1px solid black; */
+    /* border: 1px solid #ff0000; */
+    width: 150px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    left: 10px;
+    /* margin-left: 10px; */
+}
+main .manage-analytics-section section .header .second span {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #03685745;
+    color: #7cdd05;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .manage-analytics-section section .header .second button {
+    padding: 8px;
+    border-radius: .3em;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+    background: #036857;
+    color: #b6fb9a;
+}
+main .manage-analytics-section section .analytics-record-cards {
+    width: 100%;
+    height: 80%;
+    margin-top: 10px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+main .manage-analytics-section section .analytics-record-cards .card {
+    width: 97%;
+    background: rgb(0, 77, 128);
+    border: .5px solid rgb(1, 146, 1);
+    margin: 0 auto;
+    border-radius: 1em;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background: rgba(128, 0, 85, 0.037);
+    box-shadow: 0 5px 10px 0 rgba(28, 28, 28, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    border: 2px solid rgb(3, 122, 112);
+}
+main .manage-analytics-section section .analytics-record-cards .card .row{
+    padding: 5px;
+    margin: 5px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .manage-analytics-section section .analytics-record-cards .card .row .box {
+    width: 30%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+main .manage-analytics-section section .analytics-record-cards .card .row .box span:first-child {
+    color: goldenrod;
+    font-size: 13px;
+}
+main .manage-analytics-section section .analytics-record-cards .card .row .box span:last-child {
+    color: bisque;
+    font-size: 12px;
+}
+main .manage-analytics-section section .analytics-record-cards .card .row .box button {
+    padding: 8px;
+    border-radius: .2em;
+    border: none;
+    cursor: pointer;
+    background: #036857;
+    color: #b6fb9a;
+}
+main .manage-analytics-section section .analytics-record-cards .card .fourth-row .box-3 {
+    /* background: red; */
+    position: relative;
+    right: 10px;
+}
+main .manage-analytics-section section .analytics-record-cards .card .fourth-row table #period-label {
+    color: rgb(240, 169, 4);
+}
+main .manage-analytics-section section .analytics-record-cards .card .fourth-row table tr {
+    text-align: center;
+}
+
+/* ---------------- About Us Section */
+main .about-section {
+    width: 0%;
+    height: 100%;
+    transition: .2s all;
+    overflow: hidden;
+    display: none;
+}
+main .about-section section {
+    width: 100%;
+    height: 100%;
+}
+main .about-section section .firts {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+main .about-section section .firts .logo {
+    width: 100px;
+    height: 100px;
+    background: navy;
+    border-radius: 50%;
+    margin: 5px;
+    background-image: url(assets/icons/CrafoTech.png);
+    background-size: 100%;
+}
+main .about-section section .firts .logo img {
+    width: 100%;
+}
+main .about-section section .firts .txt {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: .4em;
+    background: #156b70b8;
+    margin: 5px;
+    color: bisque;
+}
+main .about-section section .second {
+    width: 100%;
+    color: #4cf6da;
+}
+main .about-section section .second .head {
+    width: 100%;
+    
+}
+main .about-section section .second .head span {
+    margin-left: 10px;
+    font-weight: bolder;
+    font-size: 20px;
+    color: #c6d05f;
+}
+main .about-section section .second .apps {
+    width: 98%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 0 auto;
+    margin-top: 10px;
+    padding: 1;
+}
+main .about-section section .second .apps .app-card {
+    width: 25%;
+    border-radius: .3em;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+}
+main .about-section section .second .apps .app-card span img {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    border-radius: 50%;
+}
+main .about-section section .third {
+    width: 100%;
+    padding: 20px;
+}
+main .about-section section .third .head {
+    width: 100%;
+    
+}
+main .about-section section .third .head span {
+    margin-left: 10px;
+    font-weight: bolder;
+}
+
+main .about-section section .third .txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; 
+}
+main .about-section section .third .txt span {
+    font-size: 20px;
+    color: rgb(191, 188, 188);
+}
+main .about-section section .third .txt span span {
+    font-weight: bolder;
+    color: whitesmoke;
+}
+
+/* ---------------- Asset management Pop Up */
+main .asset-management-pop {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    border: 2px solid black;
+    display: none;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+main .asset-management-pop section {
+    width: 100%;
+    height: 100%;
+    background: gainsboro;
+}
+main .asset-management-pop section .head {
+    background: #701556;
+    height: 12%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .asset-management-pop section .head span {
+    color: whitesmoke;
+    font-size: 20px;
+    font-weight: bolder;
+}
+main .asset-management-pop section .form {
+    background: gray;
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 80%;
+    
+}
+main .asset-management-pop section .form label {
+    width: 90%;
+    /* border: 1px solid; */
+    padding: 3px;
+    transition: .2s all;
+}
+main .asset-management-pop section .form label span {
+    /* border:  1px solid goldenrod; */
+    margin-left: 10px;
+    font-weight: bolder;
+    transition: .2s all;
+}
+main .asset-management-pop section .form label input {
+    width: 99%;
+    padding: 15px;
+    border-radius: .3em;
+    margin-top: 5px;
+    border: none;
+    transition: .2s all;
+}
+main .asset-management-pop section .form label select {
+    width: 99%;
+    padding: 15px;
+    border-radius: .3em;
+    margin-top: 5px;
+    border: none;
+    transition: .2s all;
+}
+main .asset-management-pop section .form label .input-err-msg {
+    color: rgb(255, 0, 162);
+    display: none;
+    transition: .2s all;
+}
+main .asset-management-pop section .form .btns {
+    width: 87%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+main .asset-management-pop section .form .btns button {
+    padding: 10px;
+    width: 45%;
+    border-radius: .3em;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: .2s all;
+}
+
+
+
+/* ---------------- Notification Section */
+main .notification-section {
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+main .notification-section section {
+    width: 100%;
+    height: 100%;
+    margin-top: 10px;
+}
+main .notification-section section .message-box {
+    width: 95%;
+    height: 140px;
+    margin: 0 auto;
+    border-radius: .3em;
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    margin-top: 10px;
+}
+main .notification-section section .message-box .msg-head {
+    /* background: navajowhite; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+main .notification-section section .message-box .msg-head span {
+    font-weight: bold;
+    padding: 2px;
+    color: #008d76;
+    font-size: 18px;
+    margin-left: 10px;
+}
+main .notification-section section .message-box .msg-head img {
+    width: 20px;
+    height: 25px;
+    cursor: pointer;
+    margin-top: 5px;
+    margin-right: 5px;
+}
+main .notification-section section .message-box .msg-body {
+    /* background: rgb(193, 192, 190); */
+    height: 86%;
+}
+main .notification-section section .message-box .msg-body .txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    color: bisque;
+    
+}
+main .notification-section section .message-box .msg-body .txt #msg-txt {
+    /* background: rgb(112, 112, 254); */
+    margin-left: 10px;
+    width: 100%;
+    height: 72%;
+    font-size: 15px;
+    margin-left: 15px;
+}
+main .notification-section section .message-box .msg-body .txt #msg-time {
+    display: flex;
+    flex-direction: column;
+    align-items: last baseline;
+    width: 100%;
+    height: 25%;
+    /* background: #701556; */
+    font-size: 11px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+
+}
+
+/* ---------------- FAQs Section */
+main .faqs-section {
+    width: 100%;
+    height: 100%;
+    overflow: scroll;
+    scrollbar-width: none;
+    display: none;
+}
+main .faqs-section section {
+    width: 100%;
+    height: 100%;
+    margin-top: 10px;
+}
+main .faqs-section section .message-box {
+    width: 95%;
+    height: 140px;
+    margin: 0 auto;
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    border-radius: .3em;
+    margin-top: 10px;
+}
+main .faqs-section section .message-box .msg-head {
+    /* background: navajowhite; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+main .faqs-section section .message-box .msg-head span {
+    font-weight: bold;
+    padding: 2px;
+    color: #008d76;
+    font-size: 18px;
+}
+main .faqs-section section .message-box .msg-head img {
+    width: 20px;
+    height: 25px;
+    border: 1px solid blue;
+    cursor: pointer;
+    margin-top: 5px;
+    margin-right: 5px;
+}
+main .faqs-section section .message-box .msg-body {
+    /* background: rgb(193, 192, 190); */
+    height: 86%;
+}
+main .faqs-section section .message-box .msg-body .txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    color: bisque;
+}
+main .faqs-section section .message-box .msg-body .txt #msg-txt {
+    /* background: rgb(112, 112, 254); */
+    width: 100%;
+    height: 72%;
+    font-size: 15px;
+    margin-left: 5px;
+}
+main .faqs-section section .message-box .msg-body .txt #msg-time {
+    display: flex;
+    flex-direction: column;
+    align-items: last baseline;
+    width: 100%;
+    height: 25%;
+    /* background: #701556; */
+    font-size: 11px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+
+}
+
+/* ---------------- FAQs Section */
+main .msg-popup {
+    width: 100%;
+    height: 100%;
+    overflow: scroll;
+    scrollbar-width: none;
+    background: rgba(109, 109, 110, 0.472);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: none;
+}
+main .msg-popup .box {
+    width: 93%;
+    height: 30%;
+    border-radius: .5em;
+    background: rgb(104, 3, 80);
+    margin-top: 10px;
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+}
+main .msg-popup .box .head{
+    background: gold;
+    height: 20%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    
+    /* padding: 8px; */
+}
+main .msg-popup .box .head span {
+    margin-left: 10px;
+}
+main .msg-popup .box .head img {
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+main .msg-popup .box .body {
+    width: 100%;
+    height: 60%;
+    background: navy;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .msg-popup .box .btns {
+    width: 100%;
+    height: 10%;
+    background: navy;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+main .msg-popup .box .btns button {
+    padding: 10px;
+    width: 100px;
+    margin: 8px;
+    border-radius: .3em;
+    border: none;
+    cursor: pointer;
+}
+
+/* --------------- LOADDING SCREEN */
+main .loading-screen {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background: rgba(13, 24, 20, 0.83);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+main .loading-screen .load {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 10px solid rgb(190, 208, 1);
+    border-left-color: #701556;
+    border-top-color: #701556;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation-name: loading_screen;
+    animation-timing-function: linear;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+}
+main .loading-screen  span {
+    color: whitesmoke;
+    font-weight: bolder;
+    padding: 8px;
+    position: relative;
+    right: 60px;
+}
+
+main .pops {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background: rgba(0, 0, 0, 0.456);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+main .pops .pop  {
+    width: 90%;
+    height: 40%;
+}
+main .pops .pop section {
+    width: 100%;
+    height: 100%;
+    background: gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+main .pops .pop .head {
+    width: 100%;
+    height: 20%;
+    background: rebeccapurple;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+main .pops .pop .head span {
+    color: whitesmoke;
+    margin-left: 10px;
+}
+main .pops .pop .head img {
+    width: 25px;
+    padding: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    border-radius: .3em;
+}
+main .pops .pop .head img:hover{
+    background: rgb(255, 0, 217);
+}
+main .pops .pop .main {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(54, 156, 176, 0.239);
+}
+main .pops .pop .main span {
+    font-size: 18px;
+    color: rgb(246, 243, 231);
+}
+main .pops .pop .footer{
+    width: 100%;
+    height: 20%;
+    /* background: goldenrod; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .pops .pop .footer button {
+    width: 30%;
+    padding: 10px;
+    border: none;
+    border-radius: .3em;
+    margin: 10px;
+    cursor: pointer;
+    background: #015269;
+    color: whitesmoke;
+}
+
+main .pops .pop .err-section .head {
+    background: red;
+}
+main .pops .pop .succ-section .head {
+    background: rgb(20, 73, 1);
+}
+main .pops .pop .succ-section .head span {
+    color: white;
+}
+
+/* ------ Data Input Pops ------ */
+main .data-input-pops {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    background: black;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+main .data-input-pops .data-input-pop {
+    width: 100%;
+    height: 100%;
+    background: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main .data-input-pops .data-input-pop .box {
+    width: 98%;
+    background: burlywood;
+}
+main .data-input-pops .data-input-pop .box .head {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    /* background: lightblue; */
+}
+main .data-input-pops .data-input-pop .box .head span {
+    color: green;
+    width: 100%;
+}
+main .data-input-pops .data-input-pop .box .main {
+    width: 100%;
+    /* background: lightgray; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main .data-input-pops .data-input-pop .box .main label {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main .data-input-pops .data-input-pop .box .main label span {
+    padding: 5px;
+    margin-right: 100px;
+    font-size: 18px;
+}
+main .data-input-pops .data-input-pop .box .main label input {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: .2em;
+}
+main .data-input-pops .data-input-pop .box .footer {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-top: 8px;
+}
+main .data-input-pops .data-input-pop .box .footer button {
+    width: 37%;
+    padding: 10px;
+    border: none;
+    border-radius: .2em;
+    margin: 10px;
+}
+@keyframes loading_screen {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ----------------- MEDIA SCREENS --------------------------- */
+@media only screen and (max-width: 480px) {
+    /* body {
+        background: rgb(97, 241, 97);
+    } */
+}

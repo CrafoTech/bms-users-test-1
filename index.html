@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#000000">
+    <title>BMS CLIENT</title>
+  </head>
+  <body>
+    <header>
+        <!-- <div class="onlinestatus">
+            <h2>Your Offline</h2>
+            <button onclick="reloadPage()">Reload</button>
+        </div> -->
+        <div class="initial-screen">
+          <section>
+            <div class="card-1">
+              <div class="app-logo"><span>BMS</span></div>
+              <div class="txt">
+                <p>
+                  <span>Boda Management System</span>
+                  <span>Keeping your assets active</span>
+                </p>
+              </div>
+            </div>
+            <div class="card-2">
+              <p>Crafo Technologies</p>
+            </div>
+            <div class="card-2"></div>
+          </section>
+        </div>
+    </header>
+    <main>
+      <div class="login-screen">
+        <section>
+            <div class="form">
+                <div class="head">
+                    <h1>Login</h1>
+                </div>
+                <div class="fields">
+                    <label>
+                        <span><img src="assets/icons/email-lime.png" alt="">Email</span>
+                        <input type="text" name="" id="login_email_txt">
+                    </label>
+                    <label>
+                        <span><img src="assets/icons/lock-lime.png" alt="">Password</span>
+                        <input type="password" name="" id="login_id_txt">
+                    </label>
+                    <img src="assets/icons/view_open.png" alt="" id="view_passowrd">
+                    <button onclick="clientLogInBtn()">Login</button>
+                </div>
+            </div>
+        </section>
+      </div>
+      <div class="main-screen">
+          <section>
+            <div class="section-header">
+                <div class="menue menue-open">
+                    <div class="slash slash-1"></div>
+                    <div class="slash slash-2"></div>
+                    <div class="slash slash-3"></div>
+                </div>
+                <div class="section-indicator">
+                    <p id="section_indicator">Dashboard</p>
+                    <button onclick="logOutBtn(this)" id="logout-btn">Logout</button>
+                </div>
+            </div>
+            <div class="menue-section ">
+                <div class="menue-body">
+                    <div class="sec-1">
+                        <div class="profile-pic"> </div>
+                        <div class="profile-name">
+                            <p id="account_user_name">John Doe</p>
+                        </div>
+                        <div class="menue-close">
+                            <div class="slash slash_1"></div>
+                            <div class="slash slash_2"></div>
+                        </div>
+                    </div>
+                    <div class="sec-2">
+                        <div class="section-btns dashboard-btn">
+                            <p>
+                                <img src="assets/icons/dashboard-image-lime.png" alt="">
+                                <span>Dashboard</span>
+                            </p>
+                        </div>
+                        <div class="section-btns analytics-btn">
+                            <p>
+                                <img src="assets/icons/analytics-lime.png" alt="">
+                                <span>Analytics</span>
+                            </p>
+                        </div>
+                        <div class="section-btns account-btn">
+                            <p>
+                                <img src="assets/icons/account-lime.png" alt="">
+                                <span>Account</span>
+                            </p>
+                        </div>
+                        <div class="section-btns manage-btn">
+                            <p>
+                                <img src="assets/icons/asset-manage-lime.png" alt="">
+                                <span>Manage Assets</span>
+                            </p>
+                        </div>
+                        <div class="section-btns notification-btn">
+                            <p>
+                                <img src="assets/icons/notification-lime.png" alt="">
+                                <span>Notification</span>
+                            </p>
+                        </div>
+                        <div class="section-btns faqs-btn">
+                            <p>
+                                <img src="assets/icons/faqs-lime.png" alt="">
+                                <span>FAQS</span>
+                            </p>
+                        </div>
+                        <div class="section-btns about-btn">
+                            <p>
+                                <img src="assets/icons/about-lime.png" alt="">
+                                <span>About Us</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menue-footer">
+                    <div class="sec-1">
+                        <div class="txt">
+                            <p>Dark mode</p>
+                        </div>
+                        <div class="mode mode_div" >
+                            <div class="mode-box-1"></div>
+                            <div class="mode-box-2"></div>
+                        </div>
+                    </div>
+                    <div class="sec-2">
+                        <div class="company-logo"></div>
+                        <div class="company-name">
+                            <span>Boda Management System</span>
+                            <span>Crafo Technologies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="dashboard-section screen-section">
+                <section>
+                    <div class="first-cards">
+                        <div class="cards">
+                            <div class="card card_1">
+                                <span id="num_p">
+                                    40+
+                                </span>
+                                <span id="label_p">
+                                    Asset Count
+                                </span>
+                            </div>                        
+                            <div class="card card_2">
+                                <span id="num_p">
+                                    45,000
+                                </span>
+                                <span id="label_p">
+                                    Expected Income
+                                </span>
+                            </div>  
+                            <div class="card card_3">
+                                <span id="num_p">
+                                    45,000
+                                </span>
+                                <span id="label_p">
+                                    Proffits Generated
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="second-cards">
+                        <div class="header">
+                            <p>Assets</p>
+                        </div>
+                        <div class="record-cards">
+                            <div class="card">
+                                <div class="section section_1">
+                                    <span id="label">AssetID</span>
+                                    <span id="content">UFY552C</span>
+                                </div>
+                                <div class="section section_2">
+                                    <span id="label">Ride</span>
+                                    <span id="content">John Doe</span>
+                                </div>
+                                <div class="section section_1">
+                                    <span id="label">Tel No.</span>
+                                    <span id="content">756334827</span>
+                                </div>
+                                <div class="section section_1">
+                                    <span id="label">Company</span>
+                                    <span id="content">Watu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="analytics-section screen-section">
+                <section>
+                    <div class="header">
+                        <div class="first">
+                            <div class="select-sort-1">
+                                <input type="date" id="filter-date">
+                                <span>Records for <span id="recordsFor">dd/mm/yyyy</span></span>
+                            </div>
+                            <div class="select-sort-2">
+                                <button><img src="assets/icons/filter.png" alt=""></button>
+                                <div class="filter_card">
+                                    <span>AssetID</span>
+                                    <span>Rider</span>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="second">
+                        <button onclick="generateNewAssetDataEntryBtn(this)">New Records</button>
+                    </div>
+                    </div>
+                    <div class="analytics-record-cards analytics-records">
+                        <div class="card">
+                            <div class="row first-row">
+                                <div class="box box-1">
+                                    <span>AssetID</span>
+                                    <span>UFY552C</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Rider</span>
+                                    <span>John Doe</span>
+                                </div>
+                                <div class="box box-3">
+                                    <button>Edit</button>
+                                </div>
+                            </div>
+                            <div class="row second-row">
+                                <div class="box box-1">
+                                    <span>Expected</span>
+                                    <span>15,000</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Recieved</span>
+                                    <span>15,000</span>
+                                </div>
+                                <div class="box box-3">
+                                    <button>Submit</button>
+                                </div>
+                            </div>
+                            <div class="row third-row">
+                                <div class="box box-1">
+                                    <span>Balance</span>
+                                    <span>0</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Wallet</span>
+                                    <span>3,000</span>
+                                </div>
+                                <div class="box box-3">
+                                    
+                                </div>
+                            </div>
+                            <div class="row fourth-row">
+                                <div class="box box-1">
+                                    <span>Issue Date</span>
+                                    <span>15-04-2026</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Payment Date</span>
+                                    <span>15-04-2026</span>
+                                </div>
+                                <div class="box box-3">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="account-section screen-section">
+                <section>
+                    <div class="subscription-analytics">
+                        <div class="first">
+                            <span>Subscription</span>
+                            <span></span>
+                        </div>
+                        <div class="second Subscription_data">
+                            <div class="card card-1">
+                                <span>28</span>
+                                <span>Days Remaining</span>
+                            </div>
+                            <div class="card card-2">
+                                <span>10000</span>
+                                <span>Account balance</span>
+                            </div>
+                            <div class="card card-3">
+                                <span>5%</span>
+                                <span>Discount</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="user-profile">
+                        <div class="header">
+                            <p>Profile</p>
+                        </div>
+                        <div class="user-profile-form">
+                            <label>
+                                <span>
+                                    <img src="assets/icons/user-lime.png" alt="">
+                                    <span>Username</span>
+                                </span>
+                                <span>
+                                    <input type="text" id="client_user_name_txt">
+                                    <img src="assets/icons/edit.png" alt="">
+                                </span>
+                            </label>
+                            <label>
+                                <span>
+                                    <img src="assets/icons/location-lime.png" alt="">
+                                    <span>Residence</span>
+                                </span>
+                                <span>
+                                    <input type="text" id="client_user_res_txt">
+                                    <img src="assets/icons/edit.png" alt="">
+                                </span>
+                            </label>
+                            <label>
+                                <span>
+                                    <img src="assets/icons/phone-lime.png" alt="">
+                                    <span>Tel No.</span>
+                                </span>
+                                <span>
+                                    <input type="tel" id="client_user_tel_txt">
+                                    <img src="assets/icons/edit.png" alt="">
+                                </span>
+                            </label>
+                            <button onclick="submitUserProfileUpdateBtn(this)">Submit Changes</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="manage-analytics-section screen-section">
+                <section>
+                    <div class="header">
+                        <div class="first">
+                            <div class="select-sort-1">
+                                <input type="date" id="filter-date">
+                            </div>
+                            <div class="select-sort-2">
+                                <button><img src="assets/icons/filter.png" alt=""></button>
+                                <div class="filter_card">
+                                    <span>AssetID</span>
+                                    <span>Rider</span>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="second">
+                        <span id="tottal_assets">5</span>
+                        <button onclick="addNewAssetBtn(this)">+ Add Asset</button>
+                    </div>
+                    </div>
+                    <div class="analytics-record-cards managent-record-cards">
+                        <div class="card">
+                            <div class="row first-row">
+                                <div class="box box-1">
+                                    <span>AssetID</span>
+                                    <span>UFY552C</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Rider</span>
+                                    <span>John Doe</span>
+                                </div>
+                                <div class="box box-3">
+                                    <button>Edit</button>
+                                </div>
+                            </div>
+                            <div class="row second-row">
+                                <div class="box box-1">
+                                    <span>Modal</span>
+                                    <span>150A</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Bought on</span>
+                                    <span>16-04-2026</span>
+                                </div>
+                                <div class="box box-3">
+                                    <button>Delete</button>
+                                </div>
+                            </div>
+                            <div class="row third-row">
+                                <div class="box box-1">
+                                    <span>Powered By</span>
+                                    <span>EV</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Income</span>
+                                    <span>15,000</span>
+                                </div>
+                                <div class="box box-3">
+                                    
+                                </div>
+                            </div>
+                            <div class="row fourth-row">
+                                <div class="box box-1">
+                                    <span>Distributor</span>
+                                    <span>Watu</span>
+                                </div>
+                                <div class="box box-2">
+                                    <span>Profits</span>
+                                    <span>10,000</span>
+                                </div>
+                                <div class="box box-3">
+                                    <span id="period-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th id="period-label" colspan="4">Remaining Period</th>
+                                                </tr>
+                                                <tr>
+                                                    <th>Years</th>
+                                                    <th>Months</th>
+                                                    <th>Days</th>
+                                                </tr>
+                                                <tr>
+                                                    <td>1</td>
+                                                    <td>5</td>
+                                                    <td>21</td>
+                                                </tr>
+                                            </thead>
+                                        </table>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="about-section screen-section">
+                <section>
+                    <div class="firts">
+                        <div class="logo">
+                            <img src="assets/company-logo.png" alt="">
+                        </div>
+                        <div class="txt">
+                            <span>Boda Management System</span>
+                            <span>Crafo Technologies</span>
+                        </div>
+                    </div>
+                    <div class="second">
+                        <div class="head">
+                            <span>More Apps</span>
+                        </div>
+                        <div class="apps">
+                            <div class="app-card app-card-1">
+                                <span><img src="../assets/app-icons/app1.png" alt=""></span>
+                               <span>App Name</span>
+                            </div>
+                            <div class="app-card app-card-2">
+                                <span><img src="../assets/app-icons/app2.png" alt=""></span>
+                               <span>App Name</span>
+                            </div>
+                            <div class="app-card app-card-3">
+                                <span><img src="../assets/app-icons/app3.png" alt=""></span>
+                               <span>App Name</span>
+                            </div>
+                            <div class="app-card app-card-4">
+                                <span><img src="../assets/app-icons/app4.png" alt=""></span>
+                               <span>App Name</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="third">
+                        <div class="head">
+                            <span>From</span>
+                        </div>
+                        <div class="txt">
+                            <span>Company: <span>Crafo Technologies</span></span>
+                            <span>Website: <span>www.crafotech.com</span></span>
+                            <span>Email: <span>info@crafotech.com</span></span>
+                            <span>Tel: <span>+256-750-66 5-351</span></span>
+                        </div>
+                        <span>&copy;Copyright</span>
+                    </div>
+                </section>
+            </div>
+            <div class="asset-management-pop">
+                <section>
+                    <div class="head">
+                        <span>Adding an Asset</span>
+                    </div>
+                    <div class="form">
+                        <label class="new_asset_data">
+                            <span>AssetID</span>
+                            <input type="text" id="assetID_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="new_asset_data">
+                            <span>Modal</span>
+                            <input type="text" id="assetModal_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="new_asset_data">
+                            <span>Powered by</span>
+                            <input type="text" id="assetPoweredBy_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="new_asset_data">
+                            <span>Distributor</span>
+                            <input type="text" id="assetDistributor_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="new_asset_data">
+                            <span>Bought on</span>
+                            <input type="date" id="assetBuyDate_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="new_asset_data">
+                            <span>Asset on Loan</span>
+                            <select name="" id="assetOnloan_txt">
+                                <option value=""></option>
+                                <option value="true">Yes</option>
+                                <option value="false">No</option>
+                            </select>
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="rider_data">
+                            <span>Rider Name</span>
+                            <input type="text" id="riderName_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="rider_data">
+                            <span>Tel Number</span>
+                            <input type="tel" id="riderNumber_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <label class="rider_data">
+                            <span>Issue Date</span>
+                            <input type="date" id="riderIssueDate_txt">
+                            <i class="input-err-msg">error</i>
+                        </label>
+                        <div class="btns">
+                            <button onclick="cancelAssetPopBtn(this)">Cancel</button>
+                            <button onclick="saveAddNewAssetBtn(this)">Submit</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="notification-section screen-section">
+                <section class="notification-box">
+                    <div class="message-box">
+                        <div class="msg-head">
+                            <span>Subject</span>
+                            <img src="assets/icons/delete-icon.png" alt="">
+                        </div>
+                        <div class="msg-body">
+                            <div class="txt">
+                                <span id="msg-txt">Hello World</span>
+                                <span id="msg-time">
+                                    <span>8:21am</span>
+                                    <span>16-04-2026</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="faqs-section screen-section">
+                <section class="faqs-box">
+                    <div class="message-box">
+                        <div class="msg-head">
+                            <span>Subject</span>
+                        </div>
+                        <div class="msg-body">
+                            <div class="txt">
+                                <span id="msg-txt">Hello World</span>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="msg-popup">
+                <div class="box">
+                    <div class="head">
+                        <span>Title</span>
+                        <img src="assets/icons/close-icon" alt="">
+                    </div>
+                    <div class="body">
+                        <span>Hello World</span>
+                    </div>
+                    <div class="btns">
+                        <button>Yes</button>
+                        <button>No</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+      </div>
+      <div class="loading-screen">
+        <div class="load">
+        </div>
+        <span>BMS</span>
+      </div>
+      <div class="pops">
+        <div class="succes-pop pop">
+            <section>
+                <div class="head">
+                    <span>Succes</span>
+                    <img src="assets/icons/close-icon.png" alt="">
+                </div>
+                <div class="main">
+                    <span>Successfully Done</span>
+                </div>
+                <div class="footer">
+                    <button>Okay</button>
+                </div>
+            </section>
+        </div>
+      </div>
+      <div class="data-input-pops">
+        <div class="edit-money data-input-pop">
+            <div class="box">
+                <div class="head">
+                    <span>Updating Collections</span>
+                </div>
+                <div class="main">
+                    <label>
+                        <span>Todays Amount</span>
+                        <input type="number" name="" id="todays_amount_expected_txt">
+                    </label>
+                    <label>
+                        <span>Amount Recieved</span>
+                        <input type="number" name="" id="amount_recieved_txt">
+                    </label>
+                    <label>
+                        <span>Payment Date</span>
+                        <input type="date" name="" id="payment_date_txt">
+                    </label>
+                </div>
+                <div class="footer">
+                    <button onclick="cancleEditCollectionBtn()">Cancel</button>
+                    <button onclick="saveEditCollectionBtn()">Save</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+    <script>
+        if("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("/service-worker.js");
+        }
+    </script>
+  </body>
+</html>
